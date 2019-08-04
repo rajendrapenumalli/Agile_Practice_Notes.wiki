@@ -41,5 +41,7 @@
       1. Actual Velocity
    1. Sprint Burndown
    1. Escaped Defects and Defect Density
-   1. Escaped Defects and Defect Density
+
+Reeferences:
+1. https://www.sealights.io/software-development-metrics/11-scrum-metrics-and-their-value-to-scrum-teams/
 				
