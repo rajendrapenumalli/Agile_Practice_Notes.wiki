@@ -42,6 +42,10 @@
    1. Sprint Burndown
    1. Escaped Defects and Defect Density
 
+#### Test Automation Activities 
+1. in-sprint automation
+
+
 Reeferences:
 1. https://www.sealights.io/software-development-metrics/11-scrum-metrics-and-their-value-to-scrum-teams/
 				
