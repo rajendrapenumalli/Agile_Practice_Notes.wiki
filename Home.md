@@ -23,11 +23,14 @@
 #### Requirements
    1. Product Backlog
    1. Epic
-   1. User Story
+   1. User Story (5.25 to 5.5 hours per day estimation)
    1. Story Point
 #### Sizes:
    1. 1- Story Point =8 Hours
    1. 3-5 max Story Points Per Sprint
+#### Burn-down Chart/Burn-up Chart
+   1. To check trend
+   1. To understand delivery targets 
 #### Agile Metrics
    1. Sprint Velocity
       1. Estimated Velocity
