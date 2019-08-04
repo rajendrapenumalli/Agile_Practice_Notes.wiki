@@ -31,7 +31,11 @@
 #### Burn-down Chart/Burn-up Chart
    1. To check trend
    1. To understand delivery targets 
-#### Agile Metrics
+#### Agile Metrics/Scrum KPIs
+     ##### Objectives of Scrum KPIs
+           1. To measure deliverables of the scrum team and understand how much value is being delivered to customers.
+           1. To measure effectiveness of the scrum team; its contribution to the business in terms of ROI, time to market, etc.
+           1. To measure the scrum team itself in order to gauge its health and catch problems like team turnover, attrition and dissatisfied developers.
    1. Sprint Velocity
       1. Estimated Velocity
       1. Actual Velocity
