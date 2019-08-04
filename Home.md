@@ -28,5 +28,5 @@
 #### Sizes:
    1. 1- Story Point =8 Hours
    1. 3-5 max Story Points Per Sprint
-#### Agile 
+#### Agile Metrics
 				
