@@ -30,5 +30,7 @@
    1. 3-5 max Story Points Per Sprint
 #### Agile Metrics
    1. Sprint Velocity
+      1. Estimated Velocity
+      1. Actual Velocity
    1. Technical debt
 				
